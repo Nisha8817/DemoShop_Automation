@@ -1,0 +1,23 @@
+# Target build directory (Compiled files)
+/target/
+
+# Test output execution directories
+/test-output/
+/test-output-thread/
+
+# Extent Reports outputs
+/SparkReport/
+
+# Eclipse IDE configuration files
+.settings/
+.project
+.classpath
+bin/
+
+# IntelliJ IDEA configurations
+.idea/
+*.iml
+
+# OS temporary files
+.DS_Store
+Thumbs.db
